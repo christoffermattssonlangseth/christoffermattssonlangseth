@@ -39,6 +39,7 @@ Open-source toolkit for turning spatial omics datasets into interactive, shareab
 | Application | Description | Platform |
 |---|---|---|
 | [**Lunta**](https://github.com/christoffermattssonlangseth/lunta) | Reference manager with reading views, annotations, full-text search, citation export and a daily literature feed | macOS, iOS, Android, Linux, Windows |
+| [**Bylta**](https://github.com/christoffermattssonlangseth/bylta) | Know what your preschoolers should wear  | iOS, Android (coming soon) |
 | [**Grepp**](https://github.com/christoffermattssonlangseth/grepp) | Strength-training log stored as plain Markdown, with an integrated Claude-based coach | iOS, Android (coming soon) |
 | [**Stryman**](https://github.com/christoffermattssonlangseth/styrman) | Lightweight agent orchestration across Claude Code, Antigravity CLI and Codex CLI | iOS · in development |
 | [**BarVelo**](https://github.com/christoffermattssonlangseth/BarVelo) | Bar velocity measurement for velocity-based training, integrated with Grepp | iOS · in development |
