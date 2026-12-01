@@ -40,7 +40,7 @@ Open-source toolkit for turning spatial omics datasets into interactive, shareab
 |---|---|---|---|
 | [**Lunta**](https://github.com/christoffermattssonlangseth/lunta) | Reference manager with reading views, annotations, full-text search, citation export and a daily literature feed | macOS, iOS, Android, Linux, Windows |https://getlunta.app|
 | [**Bylta**](https://github.com/christoffermattssonlangseth/bylta) | Know what your preschoolers should wear  | iOS, Android (coming soon) |https://bylta.app|
-| [**Grepp**](https://github.com/christoffermattssonlangseth/grepp) | Strength-training log stored as plain Markdown, with an integrated Claude-based coach | iOS, Android (coming soon) |getgrepp.app|
+| [**Grepp**](https://github.com/christoffermattssonlangseth/grepp) | Strength-training log stored as plain Markdown, with an integrated Claude-based coach | iOS, Android (coming soon) |https://getgrepp.app|
 | [**Stryman**](https://github.com/christoffermattssonlangseth/styrman) | Lightweight agent orchestration across Claude Code, Antigravity CLI and Codex CLI | iOS · in development |https://getstyrman.app|
 | [**BarVelo**](https://github.com/christoffermattssonlangseth/BarVelo) | Bar velocity measurement for velocity-based training, integrated with Grepp | iOS · in development |-|
 | [**Lindra**](https://github.com/christoffermattssonlangseth/KidDose) | Dose tracking for pediatric ibuprofen and paracetamol | iOS |-|
