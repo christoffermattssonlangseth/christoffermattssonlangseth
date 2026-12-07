@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1400&color=58A6FF&center=true&vCenter=true&width=620&lines=Postdoctoral+researcher+%C2%B7+Karolinska+Institutet;Spatial+omics+%C2%B7+Neuroinflammation+%C2%B7+Single-cell;Research+software+in+Python%2C+Swift+and+Rust" alt="Typing SVG" />
 
 [![spatialist](https://img.shields.io/badge/spatialist-co--founder-0969da?style=flat-square)](https://www.spatial.ist)
-[![CV](https://img.shields.io/badge/Curriculum_vitae-view-57606a?style=flat-square)](https://christoffermattssonlangseth.github.io/cv.html)
+[![CV](https://img.shields.io/badge/Curriculum_vitae-view-57606a?style=flat-square)](https://langseth.bio/cv.html)
 [![Thesis](https://img.shields.io/badge/PhD_thesis-2025-57606a?style=flat-square)](https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1929647&dswid=-2336)
 
 <img src="https://skillicons.dev/icons?i=py,r,swift,rust,apple&theme=dark" alt="Languages and platforms" />
